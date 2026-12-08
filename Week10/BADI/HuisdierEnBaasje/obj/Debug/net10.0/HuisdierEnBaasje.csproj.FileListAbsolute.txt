@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\bin\Debug\net10.0\HuisdierEnBaasje.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\bin\Debug\net10.0\HuisdierEnBaasje.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\bin\Debug\net10.0\HuisdierEnBaasje.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\bin\Debug\net10.0\HuisdierEnBaasje.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\bin\Debug\net10.0\HuisdierEnBaasje.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\refint\HuisdierEnBaasje.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\HuisdierEnBaasje.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\HuisdierEnBaasje\obj\Debug\net10.0\ref\HuisdierEnBaasje.dll

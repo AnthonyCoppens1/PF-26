@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1A\\Exercises\\Exercises.csproj": {}
+    "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1B\\Exercises\\Exercises.csproj": {}
   },
   "projects": {
-    "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1A\\Exercises\\Exercises.csproj": {
+    "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1B\\Exercises\\Exercises.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1A\\Exercises\\Exercises.csproj",
+        "projectUniqueName": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1B\\Exercises\\Exercises.csproj",
         "projectName": "Exercises",
-        "projectPath": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1A\\Exercises\\Exercises.csproj",
+        "projectPath": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1B\\Exercises\\Exercises.csproj",
         "packagesPath": "C:\\Users\\antho\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1A\\Exercises\\obj\\",
+        "outputPath": "C:\\Users\\antho\\OneDrive\\Documenten\\Anthony-TM\\ProgrammingFundamentals\\PF-26\\Week09\\IADI1B\\Exercises\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\antho\\AppData\\Roaming\\NuGet\\NuGet.Config",

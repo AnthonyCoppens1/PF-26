@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\bin\Debug\net10.0\RPS.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\bin\Debug\net10.0\RPS.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\bin\Debug\net10.0\RPS.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\bin\Debug\net10.0\RPS.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\bin\Debug\net10.0\RPS.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\refint\RPS.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\RPS.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\RPS\obj\Debug\net10.0\ref\RPS.dll

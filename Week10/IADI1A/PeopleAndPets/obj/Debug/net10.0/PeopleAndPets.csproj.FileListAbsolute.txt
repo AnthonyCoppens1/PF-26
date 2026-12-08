@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\bin\Debug\net10.0\PeopleAndPets.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\bin\Debug\net10.0\PeopleAndPets.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\bin\Debug\net10.0\PeopleAndPets.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\bin\Debug\net10.0\PeopleAndPets.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\bin\Debug\net10.0\PeopleAndPets.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\refint\PeopleAndPets.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\PeopleAndPets.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\PeopleAndPets\obj\Debug\net10.0\ref\PeopleAndPets.dll

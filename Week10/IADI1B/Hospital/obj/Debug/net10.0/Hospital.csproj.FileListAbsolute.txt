@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\bin\Debug\net10.0\Hospital.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\bin\Debug\net10.0\Hospital.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\bin\Debug\net10.0\Hospital.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\bin\Debug\net10.0\Hospital.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\bin\Debug\net10.0\Hospital.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\refint\Hospital.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\Hospital.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\Hospital\obj\Debug\net10.0\ref\Hospital.dll

@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\bin\Debug\net10.0\PersonPet.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\bin\Debug\net10.0\PersonPet.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\bin\Debug\net10.0\PersonPet.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\bin\Debug\net10.0\PersonPet.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\bin\Debug\net10.0\PersonPet.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\refint\PersonPet.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\PersonPet.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1B\PersonPet\obj\Debug\net10.0\ref\PersonPet.dll

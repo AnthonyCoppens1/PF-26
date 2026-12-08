@@ -21,8 +21,8 @@ namespace MyApp
 
             */
 
-            string numbers = Console.ReadLine();
-            ArrayConverterAndSum(numbers);
+            /*string numbers = Console.ReadLine();
+            ArrayConverterAndSum(numbers);*/
 
 
             /*
@@ -37,7 +37,134 @@ namespace MyApp
 
             Crit?? 10% chance to double next action (happens randomly)
             */
+
+
+            PLAY();
         }
+
+        static void PLAY()
+        {
+            int playerHP = 100;
+            int monsterHP = 100;
+
+            while (playerHP > 0 && monsterHP > 0)
+            {
+                Console.Write($"Pick an action: 1 Attack (10-20 dmg) - 2 Heal (5-10 hp) - 3 Special (20-40 dmg) --> ");
+                int choice = Convert.ToInt32(Console.ReadLine());
+                while (choice < 1 || choice >= 4)
+                {
+                    Console.Write($"Pick a number between 1, 2 and 3: ");
+                    choice = Convert.ToInt32(Console.ReadLine());
+                }
+                Console.Write($"Player action: ");
+                Choice(choice, ref playerHP, ref monsterHP);
+
+                Console.Write($"\nMonster action: ");
+                Random mChoice = new Random();
+                Choice(mChoice.Next(4,7), ref playerHP, ref monsterHP);
+                Console.WriteLine($"\nPlayer: {playerHP} and Monster: {monsterHP}\n");
+
+
+            }
+        }
+
+        static void Choice(int Action, ref int PHP, ref int MHP)
+        {
+            switch (Action)
+            {
+                case 1: 
+                    MHP = MHP - Attack();
+                    break;
+                case 2: 
+                    PHP = PHP + Heal();
+                    break;
+                case 3: 
+                    MHP = MHP - Special();
+                    break;
+                case 4: 
+                    PHP = PHP - Attack();
+                    break;
+                case 5: 
+                    MHP = MHP + Heal();
+                    break;
+                case 6: 
+                    PHP = PHP - Special();
+                    break;
+            }
+        }
+
+        static int Attack()
+        {
+            Random quantity = new Random();
+            Random crit = new Random();
+            if (crit.Next(1,11) == 1)
+            {
+                int att = quantity.Next(10,21) * 2;
+                Console.Write($"Attack crit of {att} dmg");
+                return att;
+            }
+            else
+            {
+                int att = quantity.Next(10,21);
+                Console.Write($"Attack of {att} dmg");
+                return att;
+            }
+        }
+
+        static int Heal()
+        {
+            Random quantity = new Random();
+            Random crit = new Random();
+            if (crit.Next(1,11) == 1)
+            {
+                int heal = quantity.Next(5,11) * 2;
+                Console.Write($"Critical heal of {heal} hp");
+                return heal;
+            }
+            else
+            {
+                int heal = quantity.Next(5,11);
+                Console.Write($"heal of {heal} hp");
+                return heal;
+            }
+        }
+
+        static int Special()
+        {
+            Random quantity = new Random();
+            Random crit = new Random();
+            if (crit.Next(1,11) == 1)
+            {
+                int special = quantity.Next(20,41) * 2;
+                Console.Write($"Special crit of {special} dmg");
+                return special;
+            }
+            else
+            {
+                int special = quantity.Next(20,41);
+                Console.Write($"Special of {special} dmg");
+                return special;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
         static void ArrayConverterAndSum(string numbers)
