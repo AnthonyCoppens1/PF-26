@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\bin\Debug\net10.0\SSP.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\bin\Debug\net10.0\SSP.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\bin\Debug\net10.0\SSP.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\bin\Debug\net10.0\SSP.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\bin\Debug\net10.0\SSP.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\refint\SSP.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\SSP.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\BADI\SSP\obj\Debug\net10.0\ref\SSP.dll

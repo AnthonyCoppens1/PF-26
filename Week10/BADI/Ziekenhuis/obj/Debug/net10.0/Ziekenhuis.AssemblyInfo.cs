@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ziekenhuis")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5a34dbfa1997634b79e0e2a687ae8c4ecf0f9ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ziekenhuis")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ziekenhuis")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

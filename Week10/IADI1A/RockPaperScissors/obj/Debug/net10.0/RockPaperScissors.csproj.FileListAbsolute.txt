@@ -1,0 +1,15 @@
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\bin\Debug\net10.0\RockPaperScissors.exe
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\bin\Debug\net10.0\RockPaperScissors.deps.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\bin\Debug\net10.0\RockPaperScissors.runtimeconfig.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\bin\Debug\net10.0\RockPaperScissors.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\bin\Debug\net10.0\RockPaperScissors.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.sourcelink.json
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\refint\RockPaperScissors.dll
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.pdb
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\RockPaperScissors.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Documenten\Anthony-TM\ProgrammingFundamentals\PF-26\Week10\IADI1A\RockPaperScissors\obj\Debug\net10.0\ref\RockPaperScissors.dll
